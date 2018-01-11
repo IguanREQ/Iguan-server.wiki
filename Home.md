@@ -23,9 +23,9 @@ There is 4 types of auth:
 4. **Named token auth** _(id=3)_ - any action in event system will be checked by pair of 'token'-'token name' components. In general, this is a classic name-password pair, but reversed.
 
 ID is counting as a bitwise `or` operation with presented auth component types:
-**AUTH_TYPE_NO_AUTH    = 0x0**
-**AUTH_TYPE_TOKEN      = 0x1**
-**AUTH_TYPE_TOKEN_NAME = 0x2**
+* `AUTH_TYPE_NO_AUTH    = 0x0`
+* `AUTH_TYPE_TOKEN      = 0x1`
+* `AUTH_TYPE_TOKEN_NAME = 0x2`
 
 ### Dispatcher
 
